@@ -1,0 +1,12 @@
+services:
+  agent:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"     # bound to localhost only
+    environment:
+      PROVIDER: local             # local = deterministic, offline, GBP 0. No keys needed.
+      CHECKPOINTER: sqlite        # pauses survive container restarts
+    volumes:
+      - agent-data:/data
+volumes:
+  agent-data:

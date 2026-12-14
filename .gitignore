@@ -1,0 +1,27 @@
+# secrets / local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local data (SQLite checkpoints)
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+evals/last_results.json
+
+# Node / .NET tooling
+node_modules/
+bin/
+obj/
